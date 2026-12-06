@@ -1,20 +1,83 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=Anoop%20Reddy%20T&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40" width="100%"/>
+## Learning log
 
 <p align="center">
-  <a href="https://komarev.com/ghpvc/?username=anoopreddy2007">
-    <img src="https://komarev.com/ghpvc/?username=anoopreddy2007&label=Profile%20views&color=00FFFF&style=flat-square" alt="anoopreddy2007's profile views" />
-  </a>
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=anoopreddy2007"><img src="https://www.gitskins.com/api/section/hero?username=anoopreddy2007&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F235960143%3Fv%3D4" alt="anoopreddy2007 hero visual" /></a>
 </p>
 
-## 📊 GitHub Stats & Trophies
+**Anoop Reddy T** · Frontend or full-stack engineer
+
+## Currently learning
+
+> Building useful things and learning in public.
+
+**Learning next**
+
+- Python
+- TypeScript
+- Kotlin
+
+👥 **6** followers · **11** following
+
+## Tools I’m practicing
+
+- **Python** · 34%
+- **TypeScript** · 23%
+- **Kotlin** · 20%
+- **JavaScript** · 11%
+- **C#** · 8%
+- **CSS** · 3%
+
+## Projects in progress
+
+<details>
+<summary><b>Aurora</b> · TypeScript</summary>
+
+A premium frontend experience for a personal budgeting and money-tracking app.<br/>
+⭐ 0 · 🍴 0
+
+[View repository](https://github.com/anoopreddy2007/Aurora)
+</details>
+
+<details>
+<summary><b>OpenTutor</b> · Python</summary>
+
+An open-source AI system that personalizes learning based on individual knowledge, progress, and learning behavior.<br/>
+⭐ 0 · 🍴 0
+
+[View repository](https://github.com/anoopreddy2007/OpenTutor)
+</details>
+
+<details>
+<summary><b>Musica</b> · Kotlin</summary>
+
+A simple music app.<br/>
+⭐ 0 · 🍴 0
+
+[View repository](https://github.com/anoopreddy2007/Musica)
+</details>
+
+## Progress so far
+
+- **Current streak:** 6 days
+- **Longest streak:** 10 days
+- **Active days:** 42 days
+
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=anoopreddy2007&theme=dark&hide_border=true&cache_seconds=86400" alt="anoopreddy2007's GitHub Streak" width="49%" />
+  <img src="https://www.gitskins.com/api/section/stats?username=anoopreddy2007&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F235960143%3Fv%3D4" alt="anoopreddy2007 stats visual" />
 </p>
 
+## Learning streak
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
-</picture>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=anoopreddy2007&theme=neon" alt="anoopreddy2007 contribution activity" />
+</p>
 
+## Say hello
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=anoopreddy2007&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F235960143%3Fv%3D4" alt="anoopreddy2007 social visual" />
+</p>
+
+<a href="https://github.com/anoopreddy2007">GitHub</a>
+
+<p align="center"><sub>Anoop Reddy T · Learning profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=anoopreddy2007">GitSkins</a></sub></p>
